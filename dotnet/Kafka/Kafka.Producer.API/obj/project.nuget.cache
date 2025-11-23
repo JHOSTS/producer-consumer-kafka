@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "rapPtIQki+E=",
+  "success": true,
+  "projectFilePath": "D:\\dev\\dotnet\\Kafka\\Kafka.Producer.API\\Kafka.Producer.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Jdds_\\.nuget\\packages\\confluent.kafka\\2.12.0\\confluent.kafka.2.12.0.nupkg.sha512",
+    "C:\\Users\\Jdds_\\.nuget\\packages\\librdkafka.redist\\2.12.0\\librdkafka.redist.2.12.0.nupkg.sha512"
+  ],
+  "logs": []
+}
